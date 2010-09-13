@@ -1,156 +1,200 @@
-<h2>jQuery Print Element Options:
-    </h2>
-<dl>
-  <dd>
-    <dl>
-      <dt>
-        <div>
-          <h3>printMode</h3>
-          <dl>
-            <dt><strong style="width: 95px;;">Type:</strong><span style="color:blue;">String</span></dt>
-            <dt><strong style="width: 95px;;">Default:</strong><em>'iframe'</em></dt>
-            <dt><strong style="width: 95px;;">Description:</strong><em>
-        Sets wether the plugins behavior is to open a popup of the element to print before
-        printing, or to create a hidden iframe.
-        Possible values: 'iframe' | 'popup'
-      </em></dt>
-          </dl>
-        </div>
-        <dd>
-          <h4>
-                  Examples
-                </h4>
-          <dl>
-            <dt>Example</dt>
-            <dd>
-              <pre><code>$("selector").printElement({printMode:'popup'});</code></pre>
-            </dd>
-          </dl>
-        </dd>
-      </dt>
-      <dt>
-        <div>
-          <h3>pageTitle</h3>
-          <dl>
-            <dt><strong style="width: 95px;;">Type:</strong><span style="color:blue;">String</span></dt>
-            <dt><strong style="width: 95px;;">Default:</strong><em>''</em></dt>
-            <dt><strong style="width: 95px;;">Description:</strong><em>Print Page Title (name of the file sent to the printer)</em></dt>
-          </dl>
-        </div>
-        <dd>
-          <h4>
-                  Examples
-                </h4>
-          <dl>
-            <dt>Example</dt>
-            <dd>
-              <pre><code>$("selector").printElement({pageTitle:'thisWillBeTheNameInThePrintersLog.html'});</code></pre>
-            </dd>
-          </dl>
-        </dd>
-      </dt>
-      <dt>
-        <div>
-          <h3>overrideElementCSS</h3>
-          <dl>
-            <dt><strong style="width: 95px;;">Type:</strong><span style="color:blue;">Array</span></dt>
-            <dt><strong style="width: 95px;;">Default:</strong><em>null</em></dt>
-            <dt><strong style="width: 95px;;">Description:</strong><em>array of paths to alternate css files (optimized for print)</em></dt>
-          </dl>
-        </div>
-        <dd>
-          <h4>
-                  Examples
-                </h4>
-          <dl>
-            <dt>Example</dt>
-            <dd>
-              <pre><code>$("selector").printElement({overrideElementCSS:['thisWillBeTheCSSUsed.css','thisWillBeTheCSSUsedAsWell.css']});</code></pre>
-            </dd>
-          </dl>
-        </dd>
-      </dt>
-      <dt>
-        <div>
-          <h3>printBodyOptions</h3>
-          <dl>
-            <dt><strong style="width: 95px;;">Type:</strong><span style="color:blue;">Object</span></dt>
-            <dt><strong style="width: 95px;;">Default:</strong><em>
-        {styleToAdd: 'padding:10px;margin:10px;', classNameToAdd: ''}
-      </em></dt>
-            <dt><strong style="width: 95px;;">Description:</strong><em>
-        Contains:
-        &lt;br/&gt;
-        &lt;strong&gt;styleToAdd : &lt;/strong&gt;style attributes to add to the body of print document
-        &lt;br/&gt;
-        &lt;strong&gt;classNameToAdd : css class to add to the body of print document&lt;/strong&gt;
-
-      </em></dt>
-          </dl>
-        </div>
-        <dd>
-          <h4>
-                  Examples
-                </h4>
-          <dl>
-            <dt>Example</dt>
-            <dd>
-              <pre><code>$("selector").printElement({printBodyOptions:{styleToAdd:'padding:10px;margin:10px;color:#FFFFFF !important;',classNameToAdd : 'thisWillBeTheClassUsedAsWell'}});</code></pre>
-            </dd>
-          </dl>
-        </dd>
-      </dt>
-      <dt>
-        <div>
-          <h3>leaveOpen</h3>
-          <dl>
-            <dt><strong style="width: 95px;;">Type:</strong><span style="color:blue;">Boolean</span></dt>
-            <dt><strong style="width: 95px;;">Default:</strong><em>false</em></dt>
-            <dt><strong style="width: 95px;;">Description:</strong><em>in case of popup, determines if the print page will remain open or not</em></dt>
-          </dl>
-        </div>
-        <dd>
-          <h4>
-                  Examples
-                </h4>
-          <dl>
-            <dt>Example</dt>
-            <dd>
-              <pre><code>$("selector").printElement({leaveOpen:true,printMode:'popup'});</code></pre>
-            </dd>
-          </dl>
-        </dd>
-      </dt>
-      <dt>
-        <div>
-          <h3>iframeElementOptions</h3>
-          <dl>
-            <dt><strong style="width: 95px;;">Type:</strong><span style="color:blue;">Object</span></dt>
-            <dt><strong style="width: 95px;;">Default:</strong><em>
-        {styleToAdd: 'position:absolute;width:0px;height:0px;',classNameToAdd: ''}
-      </em></dt>
-            <dt><strong style="width: 95px;;">Description:</strong><em>
-        Contains:
-        &lt;br/&gt;
-        &lt;strong&gt;styleToAdd : &lt;/strong&gt;style attributes to add to the iframe element
-        &lt;br/&gt;
-        &lt;strong&gt;classNameToAdd : css class to add to the iframe element&lt;/strong&gt;
-
-      </em></dt>
-          </dl>
-        </div>
-        <dd>
-          <h4>
-                  Examples
-                </h4>
-          <dl>
-            <dt>Example</dt>
-            <dd>
-              <pre><code>$("selector").printElement({iframeElementOptions:{styleToAdd:'position:absolute;width:0px;height:0px;bottom:0px;',classNameToAdd : 'thisWillBeTheClassUsedAsWell'}});</code></pre>
-            </dd>
-          </dl>
-        </dd>
-      </dt>
-    </dl>
-  </dd>
-</dl>
+<div class="span-17 last"> 
+    <h3>Usage:</h3> 
+    <div id="pygments"> 
+        <div class="highlight"><pre><span class="nx">$</span><span class="p">(</span><span class="s1">&#39;SelectorToPrint&#39;</span><span class="p">).</span><span class="nx">printElement</span><span class="p">();</span> 
+</pre> 
+</div> 
+    </div> 
+    <h3>Options:</h3> 
+    <div> 
+        <h3>printMode</h3> 
+        <dl> 
+            <dt> 
+                <strong class="optionTitle">Type:</strong> 
+                <span>String</span> 
+            </dt> 
+            <dt> 
+                <strong class="optionTitle">Default:</strong> 
+                <em>'iframe'</em> 
+            </dt> 
+            <dt> 
+                <strong class="optionTitle">Description:</strong> 
+                <em>Sets wether the plugins behavior is to open a popup of the element to print before
+                    printing, or to create a hidden iframe.
+                    Possible values: 'iframe' | 'popup'</em> 
+									<div class="notice">The only mode currently available in Chrome and Opera is popup mode</div> 
+            </dt> 
+        </dl> 
+    </div> 
+    <div> 
+        <h4>Example</h4> 
+        <div id="pygments"> 
+            <div class="highlight"><pre><span class="nx">$</span><span class="p">(</span><span class="s2">&quot;selector&quot;</span><span class="p">).</span><span class="nx">printElement</span><span class="p">({</span><span class="nx">printMode</span><span class="o">:</span><span class="s1">&#39;popup&#39;</span><span class="p">});</span> 
+</pre> 
+</div> 
+        </div> 
+    </div> 
+    <div> 
+        <h3>pageTitle</h3> 
+        <dl> 
+            <dt> 
+                <strong class="optionTitle">Type:</strong> 
+                <span>String</span> 
+            </dt> 
+            <dt> 
+                <strong class="optionTitle">Default:</strong> 
+                <em>''</em> 
+            </dt> 
+            <dt> 
+                <strong class="optionTitle">Description:</strong> 
+                <em>Print Page Title (name of the file sent to the printer)</em> 
+            </dt> 
+        </dl> 
+    </div> 
+    <div> 
+        <h4>Example</h4> 
+        <div id="pygments"> 
+            <div class="highlight"><pre><span class="nx">$</span><span class="p">(</span><span class="s2">&quot;selector&quot;</span><span class="p">).</span><span class="nx">printElement</span><span class="p">({</span><span class="nx">pageTitle</span><span class="o">:</span><span class="s1">&#39;thisWillBeTheNameInThePrintersLog.html&#39;</span><span class="p">});</span> 
+</pre> 
+</div> 
+        </div> 
+    </div> 
+    <div> 
+        <h3>overrideElementCSS</h3> 
+        <dl> 
+            <dt> 
+                <strong class="optionTitle">Type:</strong> 
+                <span>Array of Strings | Array of $.fn.printElement.cssElement | Boolean</span> 
+            </dt> 
+            <dt> 
+                <strong class="optionTitle">Default:</strong> 
+                <em>null</em> 
+            </dt> 
+            <dt> 
+                <strong class="optionTitle">Description:</strong> 
+                <em>Can be one of the following 3 options:
+				<br/> 
+          1 : boolean (pass true for stripping all css linked)
+         	<br/> 2 : array of $.fn.printElement.cssElement (s)
+         	<br/> 3 : array of strings with paths to alternate css files (optimized for print)
+         </em> 
+            </dt> 
+        </dl> 
+    </div> 
+    <div> 
+        <h4>Example</h4> 
+        <div id="pygments"> 
+            <div class="highlight"><pre><span class="nx">$</span><span class="p">(</span><span class="s2">&quot;selector&quot;</span><span class="p">).</span><span class="nx">printElement</span><span class="p">(</span> 
+            <span class="p">{</span> 
+            <span class="nx">overrideElementCSS</span><span class="o">:</span><span class="p">[</span> 
+		<span class="s1">&#39;thisWillBeTheCSSUsed.css&#39;</span><span class="o">,</span> 
+		<span class="p">{</span> <span class="nx">href</span><span class="o">:</span><span class="s1">&#39;thisWillBeTheCSSUsedAsWell.css&#39;</span><span class="o">,</span><span class="nx">media</span><span class="o">:</span><span class="s1">&#39;print&#39;</span><span class="p">}]</span> 
+            <span class="p">});</span> 
+</pre> 
+</div> 
+        </div> 
+    </div> 
+    <div> 
+        <h3>printBodyOptions</h3> 
+        <dl> 
+            <dt> 
+                <strong class="optionTitle">Type:</strong> 
+                <span>Object</span> 
+            </dt> 
+            <dt> 
+                <strong class="optionTitle">Default:</strong> 
+                <em>{styleToAdd: 'padding:10px;margin:10px;', classNameToAdd: ''}</em> 
+            </dt> 
+            <dt> 
+                <strong class="optionTitle">Description:</strong> 
+                <em>Contains:
+                    <br/> 
+                    &nbsp;<strong>styleToAdd : </strong>style attributes to add to the body of print document <br/> 
+                    &nbsp;<strong>classNameToAdd :  </strong>css class to add to the body of print document</em> 
+            </dt> 
+        </dl> 
+    </div> 
+    <div> 
+        <h4>Example</h4> 
+        <div id="pygments"> 
+            <div class="highlight"><pre><span class="nx">$</span><span class="p">(</span><span class="s2">&quot;selector&quot;</span><span class="p">).</span><span class="nx">printElement</span><span class="p">(</span> 
+            <span class="p">{</span> 
+            <span class="nx">printBodyOptions</span><span class="o">:</span> 
+            <span class="p">{</span> 
+            <span class="nx">styleToAdd</span><span class="o">:</span><span class="s1">&#39;padding:10px;margin:10px;color:#FFFFFF !important;&#39;</span><span class="o">,</span> 
+            <span class="nx">classNameToAdd</span> <span class="o">:</span> <span class="s1">&#39;thisWillBeTheClassUsedAsWell&#39;</span> 
+            <span class="p">}</span> 
+            <span class="p">});</span> 
+</pre> 
+</div> 
+        </div> 
+    </div> 
+    <div> 
+        <h3>leaveOpen</h3> 
+        <dl> 
+            <dt> 
+                <strong class="optionTitle">Type:</strong> 
+                <span>Boolean</span> 
+            </dt> 
+            <dt> 
+                <strong class="optionTitle">Default:</strong> 
+                <em>false</em> 
+            </dt> 
+            <dt> 
+                <strong class="optionTitle">Description:</strong> 
+                <em>in case of popup, determines if the print page will remain open or not</em> 
+				<div class="notice">In Opera, this will be left open by default</div> 
+            </dt> 
+        </dl> 
+    </div> 
+    <div> 
+        <h4>Example</h4> 
+        <div id="pygments"> 
+            <div class="highlight"><pre><span class="nx">$</span><span class="p">(</span><span class="s2">&quot;selector&quot;</span><span class="p">).</span><span class="nx">printElement</span><span class="p">(</span> 
+            <span class="p">{</span> 
+            <span class="nx">leaveOpen</span><span class="o">:</span><span class="kc">true</span><span class="o">,</span> 
+            <span class="nx">printMode</span><span class="o">:</span><span class="s1">&#39;popup&#39;</span> 
+            <span class="p">});</span> 
+</pre> 
+</div> 
+        </div> 
+    </div> 
+    <div> 
+        <h3>iframeElementOptions</h3> 
+        <dl> 
+            <dt> 
+                <strong class="optionTitle">Type:</strong> 
+                <span>Object</span> 
+            </dt> 
+            <dt> 
+                <strong class="optionTitle">Default:</strong> 
+                <em><strong>styleToAdd : </strong>border:none;position:absolute;width:0px;height:0px;bottom:0px;left:0px;}</em> 
+            </dt> 
+            <dt> 
+                <strong class="optionTitle">Description:</strong> 
+                <em>Contains:
+                    <br/> 
+                    &nbsp;<strong>styleToAdd : </strong>style attributes to add to the iframe element
+                    <br/> &nbsp;<strong>classNameToAdd : </strong> css class to add to the iframe element</em> 
+            </dt> 
+        </dl> 
+    </div> 
+    <div> 
+        <h4>Example</h4> 
+        <div id="pygments"> 
+            <div class="highlight"><pre><span class="nx">$</span><span class="p">(</span><span class="s2">&quot;selector&quot;</span><span class="p">).</span><span class="nx">printElement</span><span class="p">(</span> 
+            <span class="p">{</span> 
+            <span class="nx">iframeElementOptions</span><span class="o">:</span> 
+            <span class="p">{</span> 
+            <span class="nx">styleToAdd</span><span class="o">:</span><span class="s1">&#39;position:absolute;width:0px;height:0px;bottom:0px;&#39;</span><span class="o">,</span> 
+            <span class="nx">classNameToAdd</span> <span class="o">:</span> <span class="s1">&#39;thisWillBeTheClassUsedAsWell&#39;</span> 
+            <span class="p">}</span> 
+            <span class="p">});</span> 
+</pre> 
+</div> 
+        </div> 
+    </div> 
+</div> 
+ 
+                        </div> 
+                    </div> 
