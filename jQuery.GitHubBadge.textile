@@ -1,0 +1,15 @@
+[Still Draft...]
+
+Options:
+      user: '', // Mandatory (Duh!)
+	    showErrors: false, //Display error messages
+	    showForks: true, //Shows not only personal public repositories, but forks as well
+	    validateUser: false //Validates that user exists (404 can not be detecteted, due to JSONP..), NOTE: Generates an extra request
+
+
+  CSS Classes used:
+        GithubBadge -> Main container
+        GithubBadgeTitle
+        GithubBadgeRepo
+        GithubBadgeFork
+        GithubBadgeError
