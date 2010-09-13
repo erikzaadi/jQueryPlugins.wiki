@@ -1,3 +1,3 @@
-[TBD]
+Late loading of javascripts and css files
 
 [[jQuery.LateLoader Options]]
